@@ -71,9 +71,9 @@ for i in {0000..0099}; do
         cp $i-energy.csv $sdl_dir/$i
         
         echo "Copy fault information"
-        # We need the fault information, however the directories 
-        # fault_cell (11GB) and fault_vertex (25MB) are really big so 
-        # we decided to keep only every 5th second
+        # We need the fault information; however, the directories 
+        # fault_cell (11GB) and fault_vertex (25MB) are really big, so 
+        # we decided to resample and keep only one entry per second
         cp $i\_1s-fault.xdmf $sdl_dir/$i
         cp $i\_1s-fault.h5 $sdl_dir/$i
 
