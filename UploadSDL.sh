@@ -4,7 +4,7 @@
 # see https://sdlctl.readthedocs.io/latest/getting_started/installation/
 # ###########################################################################
 
-# That's what I did on our gateway machine sshproxy-m.geophysik...
+# That's what I did on our gateway machine sshp...
 # 1. Update conda 
 #    not sure if this helped, conda is quite outdated on that machine
 conda update -n base -c defaults conda
@@ -27,7 +27,7 @@ pip install sdlctl -U --index-url https://gitlab.hpc.cineca.it/api/v4/projects/1
 # ######################################################## #
 #                Upload data to the SDL
 # ######################################################## #
-# Use Skript PrepareData4SDLUpload first, see
+# Use script PrepareData4SDLUpload first, see
 # https://github.com/christadler/SeisSol_Postprocessing/blob/main/PrepareData4SDLUpload.sh
 
 # logout first if you want to change the SDL environment
