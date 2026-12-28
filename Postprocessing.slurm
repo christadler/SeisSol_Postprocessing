@@ -6,7 +6,6 @@
 
 # Notification and type
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user=iris.christadler@lmu.de
 
 # (Group) Account, (max) Wall clock and Queue:
 #SBATCH --account=pn49ha
@@ -65,8 +64,8 @@ do
 #       Postprocessing Step 2: Generate visualization at end time   #
 #       ########################################################### #
 #       This will create files named $filenameprefix_final_displacement-surface.xdmf/.h5
-        #echo "Postprocessing Step 2: Generate visualization at "
-        #seissol_output_extractor $myfile --var u1 u2 u3 --time "i-1" --add2prefix _final_displacement
+        echo "Postprocessing Step 2: Generate visualization at "
+        seissol_output_extractor $myfile --var u1 u2 u3 --time "i-1" --add2prefix _final_displacement
 
 #       ########################################################### #
 #       Postprocessing Step 3: Shrink fault output (to every 1s)    #
