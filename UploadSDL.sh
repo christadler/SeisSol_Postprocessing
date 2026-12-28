@@ -41,7 +41,7 @@ sdlctl setenv prod
 sdlctl user login
 
 # Use the wizard to create the .json file
-sldctl wizard AltoTiberinaCatalog
+sdlctl wizard AltoTiberinaCatalog
 
 # Now, create the experiment first (this will return the experiment ID
 sdlctl experiment bulk -f metadata.json
