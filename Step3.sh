@@ -16,7 +16,7 @@
 # Path to directory with outputs
 # output_dir=/hppfs/scratch/0A/di35ban/AltoTiberina/outputs_test_step3
 # output_dir=/hppfs/scratch/0A/di35ban/AltoTiberina/outputs
-#output_dir=/hppfs/scratch/0A/di35ban/AltoTiberina/outputs_10bigRuns
+# output_dir=/hppfs/scratch/0A/di35ban/AltoTiberina/outputs_10bigRuns
 output_dir=/hppfs/scratch/0C/ra35zih2/AltoTiberina/outputs
 
 # ############################################## #
