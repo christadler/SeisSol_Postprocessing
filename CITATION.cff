@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SeisSol_Postprocessing"
+abstract: >-
+  Post-processing and data-preparation scripts for the SeisSol Catalog-Creation Workflow (DT-Geo): SLURM job for post-processing the SeisSol outputs of the parameter study, preparation of the results and upload to the Simulation Data Lake.
+type: software
+authors:
+  - family-names: Christadler
+    given-names: Iris
+    orcid: "https://orcid.org/0000-0002-9293-0306"
+    affiliation: "Ludwig-Maximilians-Universität München"
+version: "0.8.0"
+date-released: "2026-12-28"
+license: BSD-3-Clause
+repository-code: "https://github.com/christadler/SeisSol_Postprocessing"
+keywords:
+  - SeisSol
+  - Simulation Data Lake
+  - Research Data Management
+  - High-Performance Computing
