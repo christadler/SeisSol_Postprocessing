@@ -1,4 +1,7 @@
 # SeisSol_Postprocessing
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746301.svg)](https://doi.org/10.5281/zenodo.25746301)
+
 Postprocessing steps for DT-Geo workflow
 
 ## Step3.sh: Postprocessing scripts
