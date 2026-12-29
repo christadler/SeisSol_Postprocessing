@@ -55,7 +55,7 @@ do
         cd $i; pwd
         myfile=$i-surface.xdmf; ls -al $myfile
 #       ########################################################### #
-#       Postprocessing Step 1: Generate Ground Motion Parameters  #
+#       Postprocessing Step 1: Generate Ground Motion Parameters    #
 #       ########################################################### #
         echo "Postprocessing Step 1: Generate Ground Motion Parameters"
         srun python -u ~/SeisSol/postprocessing/science/GroundMotionParametersMaps/ComputeGroundMotionParametersFromSurfaceOutput_Hybrid.py $myfile --MP 48
