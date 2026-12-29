@@ -6,7 +6,7 @@ Run script on the outputs directory of SeisSol_ParamStudies
 
 Depending on your setup, you might need to:
 * adjust the path to SeisSol
-* adjust the conditions of the for-loop for fewer/more catalogue entries
+* adjust the conditions of the for-loop for fewer/more catalog entries
 * adjust the path of the directory in which the outputs from the previous block are stored
 
 ## PrepareData4SDLUpload.sh: Select data for SDL upload
