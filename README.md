@@ -1,6 +1,7 @@
 # SeisSol_Postprocessing
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746301.svg)](https://doi.org/10.5281/zenodo.25746301)
+[![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 
 Postprocessing steps for DT-Geo workflow
 
