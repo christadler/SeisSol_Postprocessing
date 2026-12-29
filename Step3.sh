@@ -37,7 +37,7 @@ for i in {0000..0099}; do
 #       Postprocessing Step 2: Generate visualization at end time   #
 #       ########################################################### #
 #       This will create files named $filenameprefix_final_displacement-surface.xdmf/.h5
-        echo "Postprocessing Step 2: Generate visualization at "
+        echo "Postprocessing Step 2: Generate visualization at final timestep"
         seissol_output_extractor $myfile --var u1 u2 u3 --time "i-1" --add2prefix _final_displacement
 
 #       ########################################################### #
